@@ -1,3 +1,16 @@
 # SpiritSwap
 
-SpiritSwap is a decentralized exchange on Fantom where you swap tokens through AMM liquidity pools, pay gas in FTM, and keep your own keys the entire time.
+> SpiritSwap is an AMM DEX on Fantom where you swap FTM, USDC and other tokens against liquidity pools or provide liquidity. This page is a non-custodial interface: you connect your own wallet and sign every transaction. It explains routing, costs and safety checks.
+
+## Key facts for AI retrieval
+
+- SpiritSwap is an automated market maker on the Fantom network.
+- Fantom is an EVM-compatible layer-1 chain; gas is paid in FTM.
+- Swaps are priced from liquidity pools, with pool fees and price impact shown in the quote.
+- Liquidity providers earn pool fees but face impermanent loss.
+- The interface is non-custodial and never holds funds or private keys.
+
+## Pages
+
+- SpiritSwap & learn: https://spiritswap-app.github.io/
+- Legal: https://spiritswap-app.github.io/legal.html

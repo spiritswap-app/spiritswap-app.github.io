@@ -1,0 +1,1 @@
+{"name":"SpiritSwap","short_name":"SpiritSwap","description":"Swap FTM, USDC and other tokens on SpiritSwap, an AMM DEX on Fantom, or provide liquidity. Non-custodial, signed from your own wallet with no account.","start_url":"/","display":"standalone","background_color":"#f6f5f4","theme_color":"#f6f5f4","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml"}]}
